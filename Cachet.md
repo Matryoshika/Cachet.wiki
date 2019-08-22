@@ -7,7 +7,7 @@ Cachet runs continously in the background, checking everyone's playtime. Wheneve
 
 ### S:"Advancement List"
 This is a list of strings, one string per row, of advancements that will add 1 Prestige point to the player every time the player's playtime reaches the "Timer".
-For now, Cachet only supports advancements, but GameStages and possibly other quest mods will possibly be added at a further date.
+For now, Cachet only supports advancements, but GameStages and other quest mods will _possibly _be added at a further date.
 
 ### I:"Ticking Time"
 This config is how often Cachet will go through all the online players, and add to the counter in each's data.
